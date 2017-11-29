@@ -43,13 +43,7 @@ _-- notes on forcing 64-bit mode in WINE to follow --_
 ### Building on a Linux Host for a Win32 Target
 You'll want to install a cross-compiler toolchain.  On Ubuntu, use this command.
 ```
-sudo apt-get install You'll want to install a cross-compiler toolchain.  On Ubuntu, use this command.
-```
 sudo apt-get install g++-mingw-w64-i686
- 
-```
-To build, check out the sources and cd into the source directory, the issue these commands.
-
 ```
 To build, check out the sources and cd into the source directory, the issue these commands.
 ```
